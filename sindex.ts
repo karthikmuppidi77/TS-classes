@@ -90,6 +90,7 @@ type Product = {
   price: number;
 };
 
+
 let product: Product = {
   id: 4,
   name: "sunitha",
@@ -136,3 +137,5 @@ console.log(mnc)
 
 let combine :Array<number|String> = ['IBM','QR-review',3,5]
 console.log(combine)
+
+

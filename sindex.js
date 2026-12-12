@@ -79,6 +79,7 @@ if (typeof check === "number") {
 }
 // union Arrays
 let value = ["karthik", 27, 'obama'];
+console.log(value);
 let num = [2, 3, 6];
 let mnc = ['tcs', 'xtc global', 'infetic'];
 console.log(num);
